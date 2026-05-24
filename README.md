@@ -1,0 +1,1 @@
+MichelaPhotos is just a personal project it try about a local service to host photos and videos, a mobile app that will upload in automatic every photo and video that the user takes,  and another things.
